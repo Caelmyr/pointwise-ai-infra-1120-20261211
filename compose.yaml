@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:22920:22920"
+    volumes:
+      - inspection:/journal
+volumes:
+  inspection:

@@ -1,0 +1,7 @@
+{
+  "wheel": "guide",
+  "pitch": 9,
+  "offset": 3,
+  "sense": 1,
+  "sensor": "head"
+}

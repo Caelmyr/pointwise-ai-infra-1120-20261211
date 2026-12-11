@@ -1,0 +1,13 @@
+{
+  "rail": "manual",
+  "bounds": [
+    0,
+    60
+  ],
+  "initial": 19,
+  "service_gate": 0,
+  "tick_mm": [
+    5,
+    2
+  ]
+}

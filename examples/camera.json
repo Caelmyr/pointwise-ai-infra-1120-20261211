@@ -1,0 +1,9 @@
+{
+  "camera": "head",
+  "ceiling": 200,
+  "minimum_pixels": 2,
+  "minimum_mean": [
+    90,
+    1
+  ]
+}

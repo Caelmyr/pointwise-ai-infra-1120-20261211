@@ -1,0 +1,10 @@
+{
+  "epoch": "working",
+  "anchor": 20,
+  "raw_at_anchor": 0,
+  "direction": 1,
+  "scale": 3,
+  "gauge": "edge",
+  "observed_physical": 19,
+  "observed_raw": -3
+}

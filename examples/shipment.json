@@ -1,0 +1,11 @@
+{
+  "run": "workbench",
+  "shard": "a",
+  "rows": [
+    {
+      "wheel": "guide",
+      "frame": "sample",
+      "phase": 1
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "run": "workbench",
+  "move": "spot",
+  "physical": 25,
+  "purpose": "scan"
+}
