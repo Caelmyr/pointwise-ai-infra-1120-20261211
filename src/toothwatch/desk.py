@@ -1,3 +1,4 @@
+from .campaign import service as campaign
 from .datum import service as datum
 from .folio import inspection as dossier
 from .folio.service import healthcheck, open_book
@@ -9,7 +10,7 @@ from .teeth import service as teeth
 from .travel import service as move
 
 
-STATIONS = (rail, teeth, datum, move, camera, gate, dossier)
+STATIONS = (rail, teeth, datum, move, camera, gate, dossier, campaign)
 HANDLERS = {action: handler for station in STATIONS for action, handler in station.ACTIONS.items()}
 MUTATIONS = frozenset().union(*(getattr(station, 'WRITES', ()) for station in STATIONS))
 
